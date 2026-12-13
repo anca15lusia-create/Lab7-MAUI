@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampeanAncaLusiaLab7.AboutPage"
+             Title="About">
+    <VerticalStackLayout Spacing="10" Margin="10">
+        <HorizontalStackLayout Spacing="10">
+            <Image Source="shop_list.png"
+                   SemanticProperties.Description="My Shopping Lists"
+                   HeightRequest="64" />
+            <Label Text="My Shopping Lists"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   VerticalOptions="End" />
+            <Label Text="v1.0"
+                   FontSize="22"
+                   VerticalOptions="End" />
+        </HorizontalStackLayout>
+        <Label Text="This app will help you to manage your shopping lists." />
+    </VerticalStackLayout>
+</ContentPage>

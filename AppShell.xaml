@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:CampeanAncaLusiaLab7"
+       x:Class="CampeanAncaLusiaLab7.AppShell"
+       Shell.FlyoutBehavior="Disabled">
+    <TabBar>
+        <ShellContent Title="Welcome"
+                      ContentTemplate="{DataTemplate local:MainPage}" />
+
+        <ShellContent Title="About"
+                      ContentTemplate="{DataTemplate local:AboutPage}" />
+
+        <ShellContent Title="My Shopping Lists"
+                      ContentTemplate="{DataTemplate local:ListEntryPage}" />
+    </TabBar>
+</Shell>
